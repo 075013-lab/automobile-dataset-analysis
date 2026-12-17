@@ -1,0 +1,6 @@
+[
+  {"_id":"CL001","department":"Dental","site":"North Campus"},
+  {"_id":"CL002","department":"General Medicine","site":"South Campus"},
+  {"_id":"CL003","department":"Physiotherapy","site":"North Campus"},
+  {"_id":"CL004","department":"Eye Care","site":"South Campus"}
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A003",
+    "action": "correct",
+    "reason": "normalized slot"
+  },
+  {
+    "id": "A005",
+    "action": "correct",
+    "reason": "cast lead time to number"
+  },
+  {
+    "id": "A007",
+    "action": "quarantine",
+    "reason": "invalid appointment date"
+  },
+  {
+    "id": "A009",
+    "action": "quarantine",
+    "reason": "broken clinic reference"
+  },
+  {
+    "id": "A011",
+    "action": "quarantine",
+    "reason": "invalid booking lead days"
+  },
+  {
+    "id": "A013",
+    "action": "quarantine",
+    "reason": "missing slot"
+  },
+  {
+    "id": "A001",
+    "action": "remove duplicate",
+    "reason": "Repeated business key"
+  }
+]

@@ -1,0 +1,3 @@
+# Evidence
+Four original screenshots from Arunabh's automobile assignment are retained in this folder and at the root. They predate this revised workflow; they are preserved as original evidence, not claimed to show new execution.
+The updated query commands and actual live Atlas output are recorded in [query_evidence.md](query_evidence.md) and [atlas_outputs.json](../results/atlas_outputs.json). Runnable queries are in [queries.js](../queries.js).

@@ -1,0 +1,341 @@
+{
+  "database": "bdma_075013_auto",
+  "method": "Live MongoDB Atlas connector; actual queries executed",
+  "automobile_results": {
+    "Q1_diesel_economy": [
+      {
+        "_id": "V091",
+        "manufacturer_id": "nissan",
+        "body_style": "sedan",
+        "city_mpg": 45,
+        "highway_mpg": 50,
+        "price_usd": 7099
+      },
+      {
+        "_id": "V160",
+        "manufacturer_id": "toyota",
+        "body_style": "hatchback",
+        "city_mpg": 38,
+        "highway_mpg": 47,
+        "price_usd": 7788
+      },
+      {
+        "_id": "V183",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 46,
+        "price_usd": 7775
+      },
+      {
+        "_id": "V185",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 46,
+        "price_usd": 7995
+      },
+      {
+        "_id": "V064",
+        "manufacturer_id": "mazda",
+        "body_style": "sedan",
+        "city_mpg": 36,
+        "highway_mpg": 42,
+        "price_usd": 10795
+      },
+      {
+        "_id": "V188",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 42,
+        "price_usd": 9495
+      },
+      {
+        "_id": "V067",
+        "manufacturer_id": "mazda",
+        "body_style": "sedan",
+        "city_mpg": 31,
+        "highway_mpg": 39,
+        "price_usd": 18344
+      },
+      {
+        "_id": "V193",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 33,
+        "highway_mpg": 38,
+        "price_usd": 13845
+      }
+    ],
+    "Q2_budget_count": [
+      {
+        "matching_specs": 80
+      }
+    ],
+    "Q3_embedded_engine": [
+      {
+        "_id": "V130",
+        "manufacturer_id": "porsche",
+        "engine": {
+          "cylinders": 8,
+          "horsepower": 288
+        },
+        "price_usd": null
+      },
+      {
+        "_id": "V050",
+        "manufacturer_id": "jaguar",
+        "engine": {
+          "cylinders": 12,
+          "horsepower": 262
+        },
+        "price_usd": 36000
+      },
+      {
+        "_id": "V127",
+        "manufacturer_id": "porsche",
+        "engine": {
+          "cylinders": 6,
+          "horsepower": 207
+        },
+        "price_usd": 32528
+      },
+      {
+        "_id": "V128",
+        "manufacturer_id": "porsche",
+        "engine": {
+          "cylinders": 6,
+          "horsepower": 207
+        },
+        "price_usd": 34028
+      },
+      {
+        "_id": "V129",
+        "manufacturer_id": "porsche",
+        "engine": {
+          "cylinders": 6,
+          "horsepower": 207
+        },
+        "price_usd": 37028
+      }
+    ],
+    "Q4_manufacturer_join": [
+      {
+        "_id": "toyota",
+        "specs": 32
+      },
+      {
+        "_id": "nissan",
+        "specs": 18
+      },
+      {
+        "_id": "mazda",
+        "specs": 17
+      },
+      {
+        "_id": "honda",
+        "specs": 13
+      },
+      {
+        "_id": "mitsubishi",
+        "specs": 13
+      },
+      {
+        "_id": "subaru",
+        "specs": 12
+      },
+      {
+        "_id": "volkswagen",
+        "specs": 12
+      },
+      {
+        "_id": "peugeot",
+        "specs": 11
+      }
+    ],
+    "Q5_service_relationship": [
+      {
+        "_id": "V001",
+        "manufacturer_id": "alfa-romeo",
+        "services": [
+          {
+            "service_type": "Inspection",
+            "charges_inr": 800
+          },
+          {
+            "service_type": "Oil Change",
+            "charges_inr": 899
+          }
+        ],
+        "synthetic_service_count": 2
+      },
+      {
+        "_id": "V009",
+        "manufacturer_id": "audi",
+        "services": [
+          {
+            "service_type": "Brake Check",
+            "charges_inr": 1447
+          },
+          {
+            "service_type": "Oil Change",
+            "charges_inr": 1348
+          }
+        ],
+        "synthetic_service_count": 2
+      },
+      {
+        "_id": "V017",
+        "manufacturer_id": "bmw",
+        "services": [
+          {
+            "service_type": "Inspection",
+            "charges_inr": 1995
+          },
+          {
+            "service_type": "Brake Check",
+            "charges_inr": 1896
+          }
+        ],
+        "synthetic_service_count": 2
+      },
+      {
+        "_id": "V025",
+        "manufacturer_id": "dodge",
+        "services": [
+          {
+            "service_type": "Inspection",
+            "charges_inr": 2444
+          },
+          {
+            "service_type": "Oil Change",
+            "charges_inr": 2543
+          }
+        ],
+        "synthetic_service_count": 2
+      },
+      {
+        "_id": "V033",
+        "manufacturer_id": "honda",
+        "services": [
+          {
+            "service_type": "Oil Change",
+            "charges_inr": 2992
+          },
+          {
+            "service_type": "Brake Check",
+            "charges_inr": 3091
+          }
+        ],
+        "synthetic_service_count": 2
+      }
+    ],
+    "V_count": [
+      {
+        "vehicle_specs": 205
+      }
+    ],
+    "V_orphan_manufacturer": [],
+    "V_duplicate": [],
+    "V_range": [],
+    "V_missing": [
+      {
+        "_id": null,
+        "normalized_losses": 41,
+        "price": 4,
+        "doors": 2,
+        "bore": 4,
+        "stroke": 4,
+        "horsepower": 2,
+        "peak_rpm": 2
+      }
+    ],
+    "V_service_reconcile": [
+      {
+        "_id": null,
+        "total_linked_events": 129,
+        "specs_with_service": 103
+      }
+    ]
+  },
+  "service_validation": {
+    "_id": null,
+    "event_count": 129,
+    "orphan_events": 0,
+    "invalid_events": 0
+  },
+  "find_results": {
+    "documents": [
+      {
+        "_id": "V091",
+        "manufacturer_id": "nissan",
+        "body_style": "sedan",
+        "city_mpg": 45,
+        "highway_mpg": 50,
+        "price_usd": 7099
+      },
+      {
+        "_id": "V160",
+        "manufacturer_id": "toyota",
+        "body_style": "hatchback",
+        "city_mpg": 38,
+        "highway_mpg": 47,
+        "price_usd": 7788
+      },
+      {
+        "_id": "V183",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 46,
+        "price_usd": 7775
+      },
+      {
+        "_id": "V185",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 46,
+        "price_usd": 7995
+      },
+      {
+        "_id": "V064",
+        "manufacturer_id": "mazda",
+        "body_style": "sedan",
+        "city_mpg": 36,
+        "highway_mpg": 42,
+        "price_usd": 10795
+      },
+      {
+        "_id": "V188",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 37,
+        "highway_mpg": 42,
+        "price_usd": 9495
+      },
+      {
+        "_id": "V067",
+        "manufacturer_id": "mazda",
+        "body_style": "sedan",
+        "city_mpg": 31,
+        "highway_mpg": 39,
+        "price_usd": 18344
+      },
+      {
+        "_id": "V193",
+        "manufacturer_id": "volkswagen",
+        "body_style": "sedan",
+        "city_mpg": 33,
+        "highway_mpg": 38,
+        "price_usd": 13845
+      }
+    ],
+    "queryResultsCount": 13,
+    "appliedLimits": []
+  },
+  "count_result": {
+    "count": 80
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "input_rows": 205,
+  "exact_duplicate_rows": 0,
+  "invalid_rows": [],
+  "missing_sentinels": {
+    "normalized-losses": 41,
+    "price": 4,
+    "num-of-doors": 2,
+    "bore": 4,
+    "stroke": 4,
+    "horsepower": 2,
+    "peak-rpm": 2
+  },
+  "category_corrections": {
+    "alfa-romero": 3,
+    "peugot": 11
+  },
+  "retained_missing_fields": {
+    "normalized-losses": 41,
+    "price": 4,
+    "num-of-doors": 2,
+    "bore": 4,
+    "stroke": 4,
+    "horsepower": 2,
+    "peak-rpm": 2
+  },
+  "output_rows": 205,
+  "manufacturers": 22,
+  "synthetic_service_records": 129
+}

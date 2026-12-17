@@ -1,0 +1,86 @@
+{
+  "database": "bdma_075013_clinic",
+  "method": "Actual live MongoDB Atlas connector aggregation results",
+  "results": {
+    "P1_lead_time_no_show": [
+      {
+        "_id": "8-14 days",
+        "appointments": 154,
+        "no_shows": 61,
+        "no_show_pct": 39.61,
+        "eligible": true
+      },
+      {
+        "_id": "3-7 days",
+        "appointments": 101,
+        "no_shows": 20,
+        "no_show_pct": 19.8,
+        "eligible": true
+      },
+      {
+        "_id": "0-2 days",
+        "appointments": 61,
+        "no_shows": 5,
+        "no_show_pct": 8.2,
+        "eligible": true
+      }
+    ],
+    "P2_department_wait": [
+      {
+        "_id": "General Medicine",
+        "attended": 60,
+        "over_15": 39,
+        "mean_wait_min": 22.65,
+        "long_wait_pct": 65,
+        "eligible": true
+      },
+      {
+        "_id": "Eye Care",
+        "attended": 54,
+        "over_15": 21,
+        "mean_wait_min": 16.57,
+        "long_wait_pct": 38.89,
+        "eligible": true
+      },
+      {
+        "_id": "Dental",
+        "attended": 58,
+        "over_15": 18,
+        "mean_wait_min": 13.74,
+        "long_wait_pct": 31.03,
+        "eligible": true
+      },
+      {
+        "_id": "Physiotherapy",
+        "attended": 58,
+        "over_15": 14,
+        "mean_wait_min": 13.66,
+        "long_wait_pct": 24.14,
+        "eligible": true
+      }
+    ],
+    "V_status": [
+      {
+        "_id": "Attended",
+        "n": 230
+      },
+      {
+        "_id": "No-show",
+        "n": 86
+      }
+    ],
+    "V_direct_long_wait": [
+      {
+        "over_15": 92
+      }
+    ],
+    "V_count": [
+      {
+        "total": 316
+      }
+    ],
+    "V_duplicate": [],
+    "V_orphan": [],
+    "V_invalid": []
+  }
+}
